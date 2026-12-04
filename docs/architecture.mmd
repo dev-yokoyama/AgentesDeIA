@@ -1,0 +1,18 @@
+flowchart TD
+    A[Project path] --> B[Terminal CLI]
+    B --> C[Hermes Orchestrator]
+    C --> D[Security Agent]
+    C --> E[Architecture Agent]
+    C --> F[Code Quality Agent]
+    C --> G[Testing Agent]
+    C --> H[OWASP Configuration Agent]
+    C --> I[Dependency Intelligence Agent]
+    D --> J[Knowledge Base]
+    E --> J
+    F --> J
+    G --> J
+    H --> J
+    I --> J
+    J --> K[Local AI Review via Ollama]
+    K --> L[JSON and TXT Reports]
+    L --> M[Human Review]
